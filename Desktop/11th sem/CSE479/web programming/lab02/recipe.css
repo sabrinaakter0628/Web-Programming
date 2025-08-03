@@ -1,0 +1,79 @@
+/* ===== Global Page Styles ===== */
+body {
+  background-color: white;
+  font-family: Georgia, Garamond, serif;
+  font-size: 11pt;
+  color: #404040;
+  margin: 30px;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Lucida Sans Unicode", Helvetica, Arial, sans-serif;
+  color: #A4A400;
+  background-color: #F0F0F0;
+  text-decoration: underline;
+  padding: 5px;
+}
+
+/* Main heading centered and bold, 22pt */
+h1 {
+  text-align: center;
+  font-size: 22pt;
+  font-weight: bold;
+}
+
+/* Other headings left-aligned, 18pt normal */
+h2 {
+  font-size: 18pt;
+  font-weight: normal;
+  text-align: left;
+}
+
+/* ===== Links ===== */
+a {
+  color: #A4A400;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Abbreviation Tooltip (tbsp, tsp) ===== */
+abbr {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+/* ===== Blockquotes (Yellow Background for Quotes) ===== */
+blockquote {
+  font-style: italic;
+  background-color: #FFFFA8;
+  padding: 10px;
+  margin-left: 40px;
+  margin-right: 40px;
+  border-left: 4px solid #A4A400;
+}
+
+/* ===== Preformatted Text (Monospace Copyright) ===== */
+pre {
+  font-family: monospace;
+  font-size: 10pt;
+  white-space: pre-wrap;
+}
+
+/* ===== Optional: Make headings tighter background (extra credit) ===== */
+h1, h2 {
+  display: inline-block;
+}
+
+/* ===== Optional: Letter spacing (extra credit) ===== */
+h1, h2 {
+  letter-spacing: 0.25em;
+}
+body {
+  background-image: url("https://www.rose-hulman.edu/class/csse/csse280/current/Homework/recipe/images/silverware.jpg");
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
